@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的作品集</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-layout">
+    <aside class="sidebar">
+      <div class="profile">
+        <img class="avatar" src="https://picsum.photos/seed/avatar/220/220" alt="我的头像">
+        <h1 class="name">张三</h1>
+        <p class="tagline">Designer / Creator</p>
+      </div>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">关于我</a></li>
+          <li><a href="#photos">摄影作品</a></li>
+          <li><a href="#videos">视频作品</a></li>
+          <li><a href="#contact">联系我</a></li>
+        </ul>
+      </nav>
+
+      <div class="social-icons" id="contact">
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:example@mail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section id="about">
+        <h2>关于我</h2>
+        <p>
+          我专注于视觉叙事与数字内容创作，喜欢用镜头记录细节，用设计连接情绪。
+          这个页面展示了我近期的摄影与视频方向探索。
+        </p>
+      </section>
+
+      <section id="photos">
+        <h2>摄影作品</h2>
+        <div class="media-grid">
+          <img src="https://picsum.photos/seed/photo1/400/300" alt="摄影作品1">
+          <img src="https://picsum.photos/seed/photo2/400/300" alt="摄影作品2">
+          <img src="https://picsum.photos/seed/photo3/400/300" alt="摄影作品3">
+          <img src="https://picsum.photos/seed/photo4/400/300" alt="摄影作品4">
+        </div>
+      </section>
+
+      <section id="videos">
+        <h2>视频作品</h2>
+        <div class="media-grid">
+          <video controls preload="metadata" poster="https://picsum.photos/seed/video1/400/300">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            您的浏览器不支持 video 标签。
+          </video>
+          <video controls preload="metadata" poster="https://picsum.photos/seed/video2/400/300">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm">
+            您的浏览器不支持 video 标签。
+          </video>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
